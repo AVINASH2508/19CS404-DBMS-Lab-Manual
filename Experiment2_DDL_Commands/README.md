@@ -117,6 +117,7 @@ CREATE TABLE STUDENT (
 ```
 
 **Output:**
+
 <img width="947" height="251" alt="image" src="https://github.com/user-attachments/assets/d5ba1482-40a9-42ba-9419-e104374d63c4" />
 
 **Question 2**
