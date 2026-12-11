@@ -121,7 +121,6 @@ ON table1.column = table2.column;
 ```
 
 **Output:**
-
 ![Output6](output.png)
 
 **Question 7**
