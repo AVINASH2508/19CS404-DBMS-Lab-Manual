@@ -5,7 +5,7 @@ To study and implement subqueries and views.
 
 ## THEORY
 
-### Subqueries
+### Subquerie
 A subquery is a query inside another SQL query and is embedded in:
 - WHERE clause
 - HAVING clause
